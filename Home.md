@@ -188,7 +188,7 @@ The Seurat input has 3 files :
 
 It will also make a graphic <span class="terminal">**<sample_name>_umi_barcodes.png**</span> with the number of UMI found (before the attempt to correct them). The height of the graph indicates the number of UMI's attached to the same cell barcode ; the barcodes are sorted according to decreasing UMI count. The cut-off used to select cells is indicated by a green dashed line.
 
-![UMI_per_barcode](http://data.bits.vib.be/hidden\azertyuiopqsdfghjklmwxcvbn/download.png)
+![UMI_per_barcode]()http://data.bits.vib.be/hidden/azertyuiopqsdfghjklmwxcvbn/download.png)
 
 ### Quality control metrics
 
